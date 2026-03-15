@@ -1,0 +1,109 @@
+{
+  "interviewerName": "",
+  "candidateName": "Alice",
+  "role": "Senior Backend Engineer",
+  "otherNotes": "",
+  "questions": [
+    {
+      "question": "What will happen when the following React component renders?",
+      "code": "import React from 'react';\nconst App = () => <div>Hello World</div>;\nexport default App;"
+    },
+    {
+      "question": "What is the purpose of using Cypress for automation?",
+      "code": "const Cypress = require('cypress');\ncy.visit('your-website-url');"
+    },
+    {
+      "question": "Describe a scenario where you used automation to improve CI/CD efficiency",
+      "code": "const pipeline = require('bitbucket-pipelines');\npipeline.run('build', 'test', 'deploy');"
+    },
+    {
+      "question": "What is the difference between functional and class components in React?",
+      "code": "function FunctionalComponent() { return <h1>Hello World</h1>; }\nclass ClassComponent extends React.Component { render() { return <h1>Hello World</h1>; } }"
+    },
+    {
+      "question": "How would you automate the testing of a web application using Cypress?",
+      "code": "describe('My Test', () => {\n  it('Visits the home page and verifies the title', () => {\n    cy.visit('/');\n    expect(cy.title()).toBe('Your Website Title');\n  });\n});"
+    },
+    {
+      "question": "What is the purpose of using Playwright for automation?",
+      "code": "const playwright = require('playwright');\nconst browser = await playwright.launch();\n// Use browser methods and elements to interact with the web page"
+    },
+    {
+      "question": "Describe a scenario where you used automation to identify and fix a production defect",
+      "code": "const pipeline = require('bitbucket-pipelines');\npipeline.run('build', 'test', 'deploy');\n// Use pipeline to run build, test, and deploy steps and identify a P1 defect"
+    },
+    {
+      "question": "What is the role of automation in software testing?",
+      "code": "Automation helps to improve software testing efficiency by automating repetitive tasks, reducing manual effort, and identifying and fixing defects early in the development cycle."
+    },
+    {
+      "question": "What are some of the benefits of using automation in software testing?",
+      "code": "Some benefits of using automation in software testing include: Reduced manual effort, reduced time spent on testing, identification and fixing of defects early in the development cycle, and improved test coverage."
+    },
+    {
+      "question": "What are some of the challenges of using automation in software testing?",
+      "code": "Some challenges of using automation in software testing include: Ensuring that automation scripts are accurate and reliable, managing dependencies between tests, and maintaining test coverage after changes to the codebase."
+    },
+    {
+      "question": "How would you integrate Cypress tests with CircleCI pipelines?",
+      "code": "const pipeline = require('bitbucket-pipelines');\npipeline.run('build', 'test', 'deploy');\n// Use pipeline to run build, test, and deploy steps and integrate Cypress tests into the pipeline"
+    },
+    {
+      "question": "What is the purpose of using a test automation framework like Cypress?",
+      "code": "A test automation framework like Cypress makes it easier to write, execute, and maintain test scripts, reducing the time and effort required to test software applications."
+    },
+    {
+      "question": "How can automation help to improve the quality of software?",
+      "code": "Automation can help to improve the quality of software by automating repetitive tasks, reducing manual effort, and identifying and fixing defects early in the development cycle. This can lead to fewer bugs, reduced testing time, and improved software quality."
+    },
+    {
+      "question": "What are some of the emerging trends in automation in software testing?",
+      "code": "Some of the emerging trends in automation in software testing include AI/GenAI-driven testing, continuous integration and continuous delivery (CI/CD), and automation of security testing."
+    },
+    {
+      "question": "What are your thoughts on the future of automation in software testing?",
+      "code": "The future of automation in software testing is likely to focus on AI/GenAI-driven testing, continuous integration and continuous delivery (CI/CD), and automation of security testing."
+    }
+  ],
+  "selectionStatus": "",
+  "finalFeedback": "",
+  "candidateInfo": {
+    "skills": [
+      "Python",
+      "Cypress",
+      "CI/CD",
+      "Automationtools",
+      "React"
+    ],
+    "experience": [
+      "Senior SDET",
+      "Freightos",
+      "United Airlines",
+      "Service Engineer",
+      "After sales R&D Engineer"
+    ],
+    "education": [
+      "B.E. Automobile Engineering"
+    ],
+    "projects": [
+      "Sales Engagement (multi-CRM)",
+      "Calls/SMS (Twilio)",
+      "Heroku→AWS mail migration"
+    ],
+    "strengths": [
+      "Technical expertise",
+      "Problem-solving skills",
+      "Communication skills",
+      "Teamwork skills",
+      "Automation expertise"
+    ],
+    "areasToExplore": [
+      "AI/GenAI-driven testing strategies"
+    ],
+    "yearsOfExperience": 9,
+    "summary": "Seasoned SDET with 5+ years of experience in automation and testing. Proven track record of delivering high-quality software solutions and improving CI/CD efficiency. Passionate about exploring new technologies and staying updated with the latest trends in the software industry."
+  },
+  "id": "e6963ea3-f0a2-4a27-9d00-7731bac3a404",
+  "createdAt": "2026-03-15T16:51:34.978Z",
+  "updatedAt": "2026-03-15T16:51:34.978Z"
+}
